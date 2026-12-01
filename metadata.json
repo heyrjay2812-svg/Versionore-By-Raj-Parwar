@@ -1,0 +1,8 @@
+{
+  "name": "VERSIONORE",
+  "description": "VERSIONORE – AI Cinema Video Player for Android smartphones, tablets, and Android TV / Google TV built with Kotlin, Jetpack Compose, Media3 ExoPlayer, real-time codec detection, and RIFE-compatible motion interpolation architecture.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

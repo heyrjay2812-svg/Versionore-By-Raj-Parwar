@@ -1,0 +1,61 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="320dp"
+    android:height="180dp"
+    android:viewportWidth="320"
+    android:viewportHeight="180">
+
+    <!-- AMOLED TV Banner Canvas -->
+    <path android:pathData="M0,0h320v180h-320z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:endX="320"
+                android:endY="180"
+                android:startX="0"
+                android:startY="0"
+                android:type="linear">
+                <item android:color="#FF000000" android:offset="0" />
+                <item android:color="#FF110C24" android:offset="0.65" />
+                <item android:color="#FF071A2B" android:offset="1" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Top & Bottom Hairline Accents -->
+    <path
+        android:fillColor="#FF8B5CF6"
+        android:fillAlpha="0.45"
+        android:pathData="M0,0h320v2h-320z" />
+    <path
+        android:fillColor="#FF38BDF8"
+        android:fillAlpha="0.45"
+        android:pathData="M0,178h320v2h-320z" />
+
+    <!-- Emblem Mark -->
+    <path
+        android:pathData="M62,54 L94,126 L126,54 L114,54 L94,100 L74,54 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:endX="126"
+                android:endY="126"
+                android:startX="62"
+                android:startY="54"
+                android:type="linear">
+                <item android:color="#FF8B5CF6" android:offset="0" />
+                <item android:color="#FF38BDF8" android:offset="1" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M86,60 L102,60 L94,76 Z" />
+
+    <!-- Wordmark Bars Representing VERSIONORE Banner Composition -->
+    <path
+        android:fillColor="#FFF4F4F5"
+        android:pathData="M148,76 h112 v8 h-112 z" />
+    <path
+        android:fillColor="#FF38BDF8"
+        android:fillAlpha="0.85"
+        android:pathData="M148,96 h76 v4 h-76 z" />
+</vector>
